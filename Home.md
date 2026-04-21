@@ -35,4 +35,4 @@ Inference Tier: We utilize dedicated LLM hardware.
 
 Why not local? While modern Mac Neural Engines are powerful, the complex "Photography Instructor" conversations and narrative sequencing require high-VRAM workstation GPUs to provide real-time, nuanced feedback.
 
-We aren't perfect; even with AI. Please file an issue if you find one, and we will fix it as quickly as possible.
+We aren't perfect, even with AI. Please file an issue if you find one, and we will fix it as quickly as possible.
